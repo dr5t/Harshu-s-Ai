@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Harshu's Ai",
+  "description": "A sleek and responsive chatting application powered by Google's Gemini API. Engage in real-time, streaming conversations with an advanced AI model.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
